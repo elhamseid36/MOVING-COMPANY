@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WELLDAY Moving Company - Professional & Trusted Moving Services</title>
+    
+    <meta name="description" content="WELDAY Moving Company provides professional, reliable, and insured moving services. Get a free quote for your residential or commercial move today!">
+    <meta name="keywords" content="moving company, residential moving, commercial moving, long-distance movers, local movers, packing services, Welday Moving">
+    <meta name="author" content="WELDAY Moving Company">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header itemscope itemtype="https://schema.org/Organization">
+        <div class="container nav-content">
+           <a href="#" class="logo-dynamic">
+    WELLDAY <span class="tagline">MOVING COMPANY</span>
+</a>
+            <meta itemprop="url" content="https://www.weldaymoving.com"> <nav id="main-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#quote" class="cta-nav">Get A Quote</a></li>
+                    <li><a href="#gallery">Gallery</a></li> 
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle navigation menu">&#9776;</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h1>Your Smooth Move Starts with WELLDAY.</h1>
+                <p>Trusted, insured, and professional movers for a stress-free experience, locally and long-distance.</p>
+                <a href="#quote" class="button primary-button">Get a Free Estimate</a>
+                </div>
+        </section>
+
+        <section id="usp" class="usp-section">
+            <div class="container">
+                <div class="usp-grid">
+                    <div class="usp-item">
+                        <span class="usp-icon">&#128737;</span> 
+                        <h3>Fully Insured & Licensed</h3>
+                        <p>Total peace of mind with comprehensive coverage for every item we handle.</p>
+                    </div>
+                    <div class="usp-item">
+                        <span class="usp-icon">&#128274;</span> 
+                        <h3>Transparent Pricing</h3>
+                        <p>No hidden fees. Upfront, competitive quotes for all local and long-distance moves.</p>
+                    </div>
+                    <div class="usp-item">
+                        <span class="usp-icon">&#9733;</span> 
+                        <h3>5-Star Rated Service</h3>
+                        <p>Consistently rated excellent by our clients across all major review platforms.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="reveal-on-scroll">Our Comprehensive Moving Services</h2>
+                <div class="service-grid">
+                    <div class="service-card">
+                        <h3>Residential Moving</h3>
+                        <p>Safe and efficient relocation for homes, apartments, and condos.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Commercial Moving</h3>
+                        <p>Minimize downtime with our professional office and business relocation expertise.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Packing & Unpacking</h3>
+                        <p>Full-service packing to secure your valuables, saving you time and effort.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Long-Distance</h3>
+                        <p>Reliable and tracked service for moves across states or provinces.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="quote" class="quote-form-section">
+            <div class="container">
+                <h2>Request a Free Moving Quote</h2>
+                <p>Tell us about your move, and we'll get back to you within one business day!</p>
+                
+                <form id="quote-form" 
+      name="quote"  
+      method="POST" 
+      data-netlify="true" 
+      class="quote-form">
+                    
+                    <div class="form-group half-width">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-group half-width">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john.doe@example.com" required>
+                    </div>
+
+                    <div class="form-group half-width">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(555) 555-5555" required>
+                    </div>
+                    
+                    <div class="form-group half-width">
+                        <label for="move-date">Preferred Move Date</label>
+                        <input type="date" id="move-date" name="move-date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="move-type">Type of Move</label>
+                        <select id="move-type" name="move-type" required>
+                            <option value="" disabled selected>Select Move Type</option>
+                            <option value="residential">Residential</option>
+                            <option value="commercial">Commercial/Office</option>
+                            <option value="long-distance">Long-Distance</option>
+                            <option value="packing-only">Packing Only</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group half-width">
+                        <label for="from-zip">Origin Zip/Postal Code</label>
+                        <input type="text" id="from-zip" name="from-zip" required>
+                    </div>
+
+                    <div class="form-group half-width">
+                        <label for="to-zip">Destination Zip/Postal Code</label>
+                        <input type="text" id="to-zip" name="to-zip" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="details">Move Details (Approx. size/items, time flexibility)</label>
+                        <textarea id="details" name="details" rows="4" placeholder="e.g., 2-bedroom apartment with heavy furniture, flexible on the exact move date."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="button primary-button">Submit Quote Request</button>
+                </form>
+            </div>
+        </section>
+
+<section id="testimonials" class="testimonials-new">
+    <div class="container">
+        <h2>What Our Clients Are Saying</h2>
+
+        <div class="slider-wrapper">
+            
+            <div class="testimonial-viewport">
+                
+                <div class="testimonial-track">
+                    
+                    <div class="testimonial-card">
+                        <p class="quote">"WELLDAY made our cross-town move effortless! The team was polite, fast, and handled our fragile items with incredible care. Highly recommend their professional service."</p>
+                        <p class="author">Saleh Umar., <span class="role">Residential Client</span></p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="quote">"Exceptional commercial moving service. They minimized our office downtime and kept everything perfectly organized. Five stars!"</p>
+                        <p class="author">Ermias G., <span class="role">CEO, TechCorp</span></p>
+                    </div>
+                    <div class="testimonial-card">
+                         <p class="quote">"From the initial quote to the final box placement, the WELLDAY team was communicative and professional. Truly the best moving experience I've ever had."</p>
+                        <p class="author">Michael B., <span class="role">Long-Distance Mover</span></p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="quote">"I used their packing service, and it was a lifesaver. Everything arrived safe and sound. The movers were friendly and very efficient."</p>
+                        <p class="author">Emily R., <span class="role">Satisfied Customer</span></p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="quote">"Fair pricing and outstanding service. They were punctual and worked tirelessly until the job was done. WELLDAY is the only moving company I'll use from now on."</p>
+                        <p class="author">James K., <span class="role">Small Business Owner</span></p>
+                    </div>
+                    
+                </div>
+            </div>
+
+            <button class="nav-button prev-button" aria-label="Previous testimonial">&#10094;</button>
+            <button class="nav-button next-button" aria-label="Next testimonial">&#10095;</button>
+
+            <div class="slide-dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+                <span class="dot" data-index="3"></span>
+                <span class="dot" data-index="4"></span>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+            <section id="gallery" class="gallery-section">
+    <div class="container">
+        <h2>Our Work in Pictures</h2>
+        <p class="section-subtitle">See the care and professionalism WELLDAY brings to every job.</p>
+
+        <div class="photo-grid">
+            <div class="gallery-item">
+                <img src="https://images.pexels.com/photos/7464708/pexels-photo-7464708.jpeg" alt="Professionally stacked moving boxes in a home.">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.pexels.com/photos/7464683/pexels-photo-7464683.jpeg" alt="WELLDAY movers carefully wrapping furniture.">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.pexels.com/photos/7464689/pexels-photo-7464689.jpeg" alt="Moving truck being loaded efficiently.">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.pexels.com/photos/7464719/pexels-photo-7464719.jpeg" alt="Happy client receiving boxes in their new home.">
+            </div>
+            </div>
+        
+    </div>
+</section>
+        
+        <section id="contact" class="contact-footer"> 
+            <div class="container">
+                <div class="contact-info">
+                    <h3>Contact WELLDAY MOVING COMPANY.</h3>
+                    <p>Ready to plan your move? Get in touch with our friendly team today.</p>
+                    <p>&#9990; Phone: <span itemprop="telephone">(226) 600-1447</span></p>
+                  <p>&#9993; Email: <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=weldaymovingcompany@gmail.com" target="_blank" itemprop="email">weldaymovingcompany@gmail.com</a></p>
+                    <div itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                        <p>&#128205; Address: <span itemprop="streetAddress">2 - 57 SCARLETT RD YORK</span>, <span itemprop="addressLocality">TORONTO</span>, <span itemprop="addressRegion">ON</span>, <span itemprop="postalCode">M64 4J8</span></p>
+                    </div>
+                </div>
+            </div>
+            <footer>
+                <p>&copy; 2025 WELLDAY Moving Company. All Rights Reserved.</p>
+            </footer>
+        </section>
+
+    </main>
+      
+   
+    <script src="script.js"></script>
+    <script>
+        // Simple JS to update the current year in the footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>
