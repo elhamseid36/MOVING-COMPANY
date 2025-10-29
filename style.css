@@ -1,0 +1,706 @@
+/* --- Global Reset and Setup --- */
+:root {
+    --primary-color: #0047AB; /* A professional, deep blue */
+    --secondary-color: #FF5733; /* A vibrant, energetic orange/red for CTAs */
+    --text-color: #333;
+    --background-light: #f4f4f9;
+    --white: #ffffff;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* --- New Keyframes for Slide-In Effect --- */
+@keyframes slideInFromLeft {
+    0% {
+        transform: translateX(-100%); 
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0); 
+        opacity: 1;
+    }
+}
+
+/* Apply the animation to the main Hero container */
+.hero {
+    /* Ensure existing styles like background and height are here */
+    background: url('placeholder-moving-truck.jpg') no-repeat center center/cover;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    
+    /* Apply the animation */
+    opacity: 0; 
+    animation: slideInFromLeft 1.2s ease-out forwards; 
+}
+
+
+@keyframes slideInFromUp {
+    0% {
+        transform: translateY(-100%); 
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0); 
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFromdown {
+    0% {
+        transform: translateY(100%); 
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0); 
+        opacity: 1;
+    }
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif; /* Recommended: Use a professional font like 'Poppins' or 'Roboto' from Google Fonts */
+    color: var(--text-color);
+    line-height: 1.6;
+    background-color: var(--white);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    margin-bottom: 0.8em;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; color: var(--primary-color); text-align: center; margin-top: 1.5em;}
+h3 { font-size: 1.4rem; }
+
+p { margin-bottom: 1em; }
+
+/* --- Buttons and Links --- */
+.button {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.primary-button {
+    background-color: var(--secondary-color);
+    color: var(--white);
+}
+
+.primary-button:hover {
+    background-color: #e64a2c; /* Slightly darker secondary color */
+    transform: translateY(-2px);
+}
+
+/* --- Header and Navigation --- */
+header {
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgb(184, 184, 231)
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+/* ======================================= */
+/* ⚡ STYLISH LOGO DESIGN ⚡               */
+/* ======================================= */
+/* ======================================= */
+/* 🚀 DYNAMIC & STYLISH FULL LOGO 🚀      */
+/* ======================================= */
+
+.logo-dynamic {
+    /* Base Link Reset */
+    text-decoration: none;
+    display: inline-block;
+    line-height: 1.1;
+    transition: transform 0.3s ease-out; /* Slight movement on hover for engagement */
+}
+
+/* WELDAY (The Primary, Strong Element) */
+.logo-dynamic {
+    font-family: 'Montserrat', sans-serif; 
+    font-size: 3.5rem; 
+    font-weight: 900; 
+    text-transform: uppercase;
+    color: var(--primary-color, #2c3e50);
+    letter-spacing: -3px; 
+    
+    /* Dynamic Motion Effect: Slants the main word */
+    transform: skewX(-5deg); 
+    
+    /* Premium Depth Effect */
+    text-shadow: 
+        3px 3px 0 var(--secondary-color, #e74c3c), 
+        5px 5px 0 rgba(0, 0, 0, 0.15); 
+}
+
+/* MOVING COMPANY (The Tagline) */
+.logo-dynamic .tagline {
+    /* Visual Contrast */
+    display: block; /* Forces it to a new line below WELDAY */
+    font-size: 0.9rem; 
+    font-weight: 600; 
+    color: var(--text-color, #444); /* Neutral color for professionalism */
+    text-transform: uppercase;
+    
+    /* Dynamic Motion Effect: Widely spaced to feel stretched and fast */
+    letter-spacing: 12px; 
+    
+    /* Alignment Adjustments */
+    margin-top: 5px; 
+    padding-left: 3px; /* Adjusts alignment due to the negative letter-spacing on WELDAY */
+}
+
+/* Interactive Polish */
+.logo-dynamic:hover {
+    transform: skewX(-5deg) translateY(-2px); /* Lifts slightly on hover */
+    cursor: pointer;
+}
+
+.logo-dynamic:hover .tagline {
+    color: var(--secondary-color, #e74c3c); /* Tagline brightens on hover */
+}
+
+#main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+#main-nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    padding: 10px 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+#main-nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+.cta-nav {
+    color: var(--secondary-color) !important;
+    font-weight: bold !important;
+    border: 2px solid var(--secondary-color);
+    border-radius: 5px;
+    padding: 8px 15px !important;
+    margin-left: 10px;
+}
+
+.cta-nav:hover {
+    background-color: var(--secondary-color);
+    color: var(--white) !important;
+}
+
+.menu-toggle {
+    display: none; /* Hide on desktop */
+}
+
+/* --- Hero Section --- */
+/* ======================================= */
+/* 🖼️ HERO SECTION STYLING (WITH IMAGE) 🖼️ */
+/* ======================================= */
+.hero {
+    /* Set a comfortable height for the hero area */
+    min-height: 80vh; /* Takes up 80% of the viewport height */
+    padding: 100px 0;
+    
+    /* 💥 1. ADD DARK OVERLAY (SCIM) AND IMAGE 💥 */
+    background-image: 
+        /* Overlay: Dark, semi-transparent black layer for text contrast */
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+        /* The actual image */
+        url('https://images.pexels.com/photos/7464684/pexels-photo-7464684.jpeg?_gl=1*auhts6*_ga*ODIyNTAzMzEyLjE3NDM0NTEwMDQ.*_ga_8JE65Q40S6*czE3NTk0MjIzMDEkbzI1JGcxJHQxNzU5NDIyODA1JGozMyRsMCRoMA..'); 
+
+    /* 2. Positioning and Sizing */
+    background-size: cover; /* Ensures the image fills the entire section */
+    background-position: center center; /* Keeps the focal point of the image centered */
+    background-attachment: fixed; /* Optional: Creates a subtle parallax effect on scroll */
+    background-repeat: no-repeat;
+    
+    /* 3. Text and Content Alignment */
+    color: #ffffff; /* Sets text color to white for contrast */
+    text-align: center;
+    display: flex;
+    align-items: center; /* Centers content vertically */
+    justify-content: center; /* Centers content horizontally */
+}
+
+/* Style the text elements for high contrast */
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    font-weight: 900;
+    line-height: 1.1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); /* Adds depth to the headline */
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    font-weight: 300;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* Style the button (assuming you have a primary-button style defined) */
+.hero .primary-button {
+    padding: 15px 35px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    /* Uses your accent color for pop */
+    background-color: var(--secondary-color, #e74c3c); 
+    border: 2px solid var(--secondary-color, #e74c3c);
+    transition: background-color 0.3s;
+}
+
+.hero .primary-button:hover {
+    background-color: transparent;
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+/* --- New USP Section Styling (Unique Selling Propositions) --- */
+.usp-section {
+    padding: 40px 0;
+    background-image: linear-gradient(to right, #c1d2ff, #a8f3c2);
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.usp-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    text-align: center;
+}
+
+.usp-item {
+    flex: 1;
+    padding: 20px;
+    border-radius: 8px;
+    /* Optional: Small background to make it pop */
+    background-color: rgba(244, 174, 174, 0.468);
+}
+
+.usp-icon {
+    font-size: 3rem;
+    color: var(--secondary-color);
+    display: block;
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+.usp-item h3 {
+    margin-bottom: 5px;
+    font-size: 1.2rem;
+    color: var(--primary-color);
+}
+
+.usp-item p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 0;
+}
+
+/* Responsive adjustment for USP */
+@media (max-width: 768px) {
+    .usp-grid {
+        flex-direction: column;
+    }
+    .usp-item {
+        margin-bottom: 15px;
+    }
+}
+
+/* --- Services Section --- */
+.services {
+    padding: 60px 0;
+    background-color: var(--background-light);
+
+    opacity: 0; 
+    animation: slideInFromUp 1.2s ease-out forwards; 
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background-color: rgb(230, 210, 210);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    transition: transform 0.3s;
+    border-style: dotted;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.service-card h3 {
+    color: var(--secondary-color);
+    margin-top: 0;
+}
+
+/* --- Quote Form Section --- */
+.quote-form-section {
+    padding: 60px 0;
+    background-color: var(--white);
+    text-align: center;
+
+    opacity: 0; 
+    animation: slideInFromdown 1.2s ease-out forwards; 
+}
+
+.quote-form {
+    max-width: 700px;
+    margin: 40px auto 0;
+    padding: 30px;
+    border: 1px solid #746666;
+    border-radius: 8px;
+    text-align: left;
+    background-color: #e3dbdb;
+    border-style: dotted;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.form-group.half-width {
+    width: 48%;
+    display: inline-block;
+}
+
+.form-group:nth-child(5) {
+    margin-right: 4%; /* Space between the two half-width fields */
+}
+
+.quote-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.quote-form input, 
+.quote-form select, 
+.quote-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.quote-form textarea {
+    resize: vertical;
+}
+
+.quote-form button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* --- Testimonials Section (Slider) --- */
+/* ======================================= */
+/* TESTIMONIALS (NEW, STYLISH, AND FIXED)  */
+/* ======================================= */
+.testimonials-new {
+    padding: 100px 0;
+    background-color: var(--light-gray, #f8f8f8); /* Light, neutral background */
+    text-align: center;
+}
+
+.testimonials-new h2 {
+    color: var(--primary-color, #2c3e50);
+    margin-bottom: 60px;
+    font-size: 2.2rem;
+}
+
+/* 1. SLIDER WRAPPER (Context for buttons) */
+.slider-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+    /* Ensure padding/border is inside the width */
+    box-sizing: border-box; 
+    padding: 0 40px; /* Space on the sides for arrows */
+}
+
+/* 2. VIEWPORT (CRITICAL FIX FOR VISIBILITY) */
+.testimonial-viewport {
+    width: 100%;
+    overflow: hidden; /* Hides the adjacent slides cleanly */
+}
+
+/* 3. SLIDER TRACK (CRITICAL FIX FOR SLOW MOVEMENT) */
+.testimonial-track {
+    display: flex;
+    width: 500%; /* Total width for 5 slides */
+    
+    /* ***** THIS IS THE KEY FOR SLOW, SMOOTH MOVEMENT (0.6s) ***** */
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); /* A smooth material design easing */
+    will-change: transform; /* Hint for browser performance */
+}
+
+/* 4. SLIDES (The individual cards) */
+.testimonial-card {
+    flex: 0 0 20%; 
+    width: 20%;
+    padding: 40px;
+    margin: 0 10px; /* Slight gap between slides */
+    background-color: var(--white);
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box; /* Includes padding in the 20% width */
+    text-align: left;
+}
+
+.testimonial-card .quote {
+    font-size: 1.3rem;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.testimonial-card .author {
+    font-weight: 700;
+    color: var(--primary-color, #2c3e50);
+    font-size: 1.1rem;
+    display: block;
+    margin-top: 15px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.testimonial-card .role {
+    font-weight: 400;
+    color: var(--secondary-color, #e74c3c);
+}
+
+/* 5. NAVIGATION BUTTONS */
+.nav-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--primary-color, #2c3e50);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    line-height: 40px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s;
+    z-index: 20; /* Ensure they are above everything */
+}
+
+.nav-button:hover {
+    background-color: var(--secondary-color, #e74c3c);
+}
+
+.prev-button {
+    left: 0;
+}
+
+.next-button {
+    right: 0;
+}
+
+/* 6. DOTS */
+.slide-dots {
+    margin-top: 30px;
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    margin: 0 5px;
+    background-color: #ccc;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.dot.active {
+    background-color: var(--secondary-color);
+    transform: scale(1.2);
+}
+
+
+/* ======================================= */
+/* GALLERY SECTION STYLING */
+/* ======================================= */
+.gallery-section {
+    padding: 80px 0;
+    background-color: var(--white);
+    text-align: center;
+}
+
+.gallery-section h2 {
+    color: var(--primary-color, #2c3e50);
+    margin-bottom: 10px;
+}
+
+.gallery-section .section-subtitle {
+    font-size: 1.15rem;
+    color: #666;
+    margin-bottom: 50px;
+}
+
+.photo-grid {
+    display: grid;
+    /* Creates a responsive grid: 2 columns on small screens, 4 on larger */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px); /* Lift effect on hover */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures images cover the area without distortion */
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.05); /* Subtle zoom effect on hover */
+} 
+/* --- Contact and Footer --- */
+.contact-footer {
+    padding: 60px 0 0;
+    background-color: var(--background-light);
+    color: var(--text-color);
+}
+
+.contact-info {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact-info h3 {
+    color: var(--primary-color);
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+/* --- Media Queries (Responsiveness) --- */
+@media (max-width: 900px) {
+    /* Adjustments for tablets and smaller screens */
+    #main-nav {
+        display: none; /* Hide nav links initially */
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--white);
+        box-shadow: var(--shadow);
+    }
+    
+    #main-nav.active {
+        display: block;
+    }
+
+    #main-nav ul {
+        flex-direction: column;
+        padding: 10px 0;
+        text-align: center;
+    }
+    
+    #main-nav ul li a {
+        display: block;
+        padding: 15px 20px;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .cta-nav {
+        margin: 10px auto 10px;
+        display: block;
+        width: fit-content;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        font-size: 1.8rem;
+        color: var(--primary-color);
+        cursor: pointer;
+    }
+
+    .form-group.half-width {
+        width: 100%;
+        margin-right: 0 !important;
+    }
+}
+
+@media (max-width: 600px) {
+    /* Adjustments for mobile phones */
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.5rem; }
+    
+    .hero {
+        padding: 60px 0;
+    }
+}
+
